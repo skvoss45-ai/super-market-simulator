@@ -1,0 +1,6 @@
+{
+  "name": "Japanese Island Survival",
+  "description": "3D open-world low-poly Japanese Island Survival game with procedural textures, dynamic weather & seasons, village, temple, caves, sailing, farming, crafting, building, combat, and real-time landscape commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
